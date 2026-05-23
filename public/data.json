@@ -1,0 +1,97 @@
+{
+  "id": "root",
+  "name": "My Computer",
+  "type": "folder",
+  "children": [
+    {
+      "id": "documents",
+      "name": "Documents",
+      "type": "folder",
+      "children": [
+        {
+          "id": "resume",
+          "name": "Resume.txt",
+          "type": "file",
+          "content": "Professional Resume\n\nName: John Doe\nEmail: john@example.com\nPhone: +1 (555) 123-4567\n\nExperience:\n- Senior Developer at Tech Corp (2020-Present)\n- Junior Developer at StartUp Inc (2018-2020)\n\nSkills:\n- React, TypeScript, Node.js\n- Database Design\n- UI/UX Design"
+        },
+        {
+          "id": "notes",
+          "name": "Notes.txt",
+          "type": "file",
+          "content": "Personal Notes\n\n- Meeting at 2 PM on Tuesday\n- Remember to call Sarah\n- Project deadline: Friday\n- Buy groceries: milk, bread, eggs"
+        },
+        {
+          "id": "projects",
+          "name": "Projects",
+          "type": "folder",
+          "children": [
+            {
+              "id": "project1",
+              "name": "WebApp.txt",
+              "type": "file",
+              "content": "Project: Mini File Explorer\n\nDescription:\nA React-based file explorer application with folder navigation,\nfile editing, and complete CRUD operations.\n\nFeatures:\n✓ Folder expansion/collapse\n✓ File creation and deletion\n✓ File editing with save functionality\n✓ Beautiful animations\n✓ Responsive design"
+            },
+            {
+              "id": "project2",
+              "name": "API Integration.txt",
+              "type": "file",
+              "content": "REST API Integration Guidelines\n\n1. Authentication\n   - Use JWT tokens\n   - Refresh token strategy\n\n2. Error Handling\n   - Consistent error codes\n   - User-friendly messages\n\n3. Rate Limiting\n   - 1000 requests per hour\n   - Per-user tracking"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "downloads",
+      "name": "Downloads",
+      "type": "folder",
+      "children": [
+        {
+          "id": "installer",
+          "name": "Installation Guide.txt",
+          "type": "file",
+          "content": "Installation Instructions\n\n1. Prerequisites:\n   - Node.js v16+\n   - npm or yarn\n\n2. Install Dependencies:\n   npm install\n\n3. Run Development Server:\n   npm run dev\n\n4. Build for Production:\n   npm run build"
+        }
+      ]
+    },
+    {
+      "id": "pictures",
+      "name": "Pictures",
+      "type": "folder",
+      "children": [
+        {
+          "id": "vacation",
+          "name": "Vacation 2023",
+          "type": "folder",
+          "children": [
+            {
+              "id": "beach",
+              "name": "Beach Photo Info.txt",
+              "type": "file",
+              "content": "Photo Info:\nLocation: Miami Beach\nDate: July 15, 2023\nCamera: Canon EOS R5\nResolution: 8192 x 5464"
+            }
+          ]
+        },
+        {
+          "id": "landscape",
+          "name": "Landscapes.txt",
+          "type": "file",
+          "content": "Landscape Photography Collection\n\n- Mountain Peaks (10 photos)\n- Ocean Sunsets (8 photos)\n- Forest Paths (12 photos)\n- Desert Dunes (6 photos)\n\nTotal: 36 high-resolution landscape images"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "type": "folder",
+      "children": [
+        {
+          "id": "playlist",
+          "name": "My Playlists.txt",
+          "type": "file",
+          "content": "Music Playlist\n\n1. Chill Vibes\n   - Song A\n   - Song B\n   - Song C\n\n2. Workout Mix\n   - Track 1\n   - Track 2\n   - Track 3"
+        }
+      ]
+    }
+  ]
+}
