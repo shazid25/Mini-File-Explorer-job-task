@@ -4,7 +4,6 @@
   "installCommand": "npm install",
   "framework": "vite",
   "outputDirectory": "dist",
-  "public": "public",
   "cleanUrls": true,
   "trailingSlash": false,
   "regions": ["iad1"],
